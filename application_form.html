@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+</head>
+<body>
+    <form action="">
+    <h2>Application Form</h2>
+
+    <label for="">First Name: * 
+    <input type="text" name="fname" id="fname" required> </label>
+    <br><br>
+
+    <label for="">Last Name: *
+    <input type="text" name="lname" id="lname" required> </label>
+    <br><br>
+
+    <label for="">Date of Birth: 
+    <input type="date" name="dob" id="dob"></label>
+    <br><br>
+
+    <label for="">Age limit from 18 to 45: * 
+    <input type="number" name="age_limit" id="age_limit" min="18" max="45" required></label>
+    <br><br>
+
+    <label for="">Gender: * <select name="gender" id="gender" required>
+            <option value="">--Select--</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+    </label>
+
+    <label for="">Email: * 
+    <input type="email" name="email" id="email" required></label>
+    <br><br>
+
+    <label for="">
+        Positions Available: 
+        <input type="radio" name="position" id="junior"> Junior developer
+        <input type="radio" name="position" id="mid-level"> Mid-level developer
+        <input type="radio" name="position" id="senior"> Senior developer
+
+        Programming Languages:
+        <input type="checkbox" name="languages" id="java"> Java
+        <input type="checkbox" name="languages" id="javaScript"> JavaScript
+        <input type="checkbox" name="languages" id="python"> Python
+    </label>
+    <br><br>
+
+    <label for="">Password: * <input type="password" name="password" id="password" required></label>
+    <label for="">Confirm Password: * <input type="password" name="confirm-password" id="conf-password" required></label>
+    <br><br>
+
+    <fieldset>
+        <legend>Registration Details *</legend>
+    <label for="">University: 
+    <input type="text" name="university" id="university" required></label>
+    <br><br>
+
+    <label for="">Institute: 
+    <input type="text" name="institute" id="institute" required></label>
+    <br><br>
+    
+    <label for="">Branch: <select name="branch" id="branch" required>Branch
+            <option value="">--Select--</option>
+            <option value="new-york">New York</option>
+            <option value="ohio">Ohio</option>
+            <option value="new-jersey">New Jersey</option>
+            <option value="brooklyn">Brooklyn</option>
+        </select>
+    </label>
+    <br><br>
+
+    <label for="">Degree: <select name="degree" id="degree" required>Branch
+            <option value="">--Select--</option>
+            <option value="cs">Computer Science</option>
+            <option value="maths">Mathematics</option>
+            <option value="mechanics">Mechanical Engineering</option>
+            <option value="bba">Business Administration</option>
+            <option value="ee">Electrical Engineering</option>
+            <option value="llb">LLB</option>
+        </select>
+            <input type="radio" name="status" id="pursuing">Pursuing
+            <input type="radio" name="status" id="completed">Completed
+    </label>
+    <br><br>
+    <label> Average GPA: <input type="number" name="gpa" step="0.1" id="gpa" required>
+            Upto: <input type="number" name="semester" id="semester" required>Th Semester
+    </label>
+    <!-- <label for="">Average GPA: 
+    <input type="text" name="gpa" id="gpa" min="1.0" max="4.0">
+
+    Upto: <input type="text" name="semester" id="semester" min="1" max="8">Th Semester
+    </label> -->
+    <br><br>
+
+    <label for="">Experience: 
+    <input type="number" name="exp" id="exp" required>Years</label>
+    <br><br>
+
+    <label for="">Your Website or Blog: <input type="url" name="website" id="website" placeholder="https://" required></label>
+    </fieldset>
+    <br>
+    
+    <input type="submit" value="Submit">
+    <input type="submit" value="Reset">
+
+    </form>
+</body>
+</html>
